@@ -14,3 +14,5 @@ int main() {
         else cout << b - sisa << "\n";
     }
 }
+
+// https://codeforces.com/problemset/problem/1328/A
